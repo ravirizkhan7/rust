@@ -1,0 +1,7 @@
+[package]
+name = "latihan_rust_tahap_1"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# Sengaja tanpa crate eksternal di Tahap 1 agar 100% langsung jalan offline!
