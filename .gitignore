@@ -1,0 +1,19 @@
+# Dependencies (wajib di-install ulang bersih oleh Vercel/Linux)
+node_modules/
+
+# Build outputs
+dist/
+build/
+.vercel/
+*.tsbuildinfo
+
+# Rust Cargo build output (untuk folder latihan/)
+target/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
